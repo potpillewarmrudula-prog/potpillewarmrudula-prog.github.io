@@ -301,3 +301,28 @@ footer {
         font-size: 38px;
     }
 }
+/* Project Technology Labels */
+.project-tech {
+    display: block;
+    color: #27D3E8;
+    font-size: 13px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+/* Improved Project Links */
+.project-link {
+    display: inline-block;
+    margin-top: 5px;
+    padding-bottom: 4px;
+    color: #27D3E8;
+    text-decoration: none;
+    border-bottom: 1px solid #27D3E8;
+    font-weight: bold;
+}
+
+.project-link:hover {
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+}
